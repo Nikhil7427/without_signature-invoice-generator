@@ -832,12 +832,11 @@
         </div> -->
 
         <div class="signature-block">
-            <!--<img src="signature.jpeg" alt="Signature">-->
-            <div>     </div>
+            <!-- <img src="signature.jpeg" alt="Signature"> -->
             <div>Authorized Signature</div>
         </div>
 
-        <!-- <div class="footer" id="invoiceFooter">
+        <!-- <div class="footer" id="invoiceFooter"> 
             This is a computer-generated proforma invoice
         </div> -->
 
@@ -876,24 +875,24 @@
 
             if (type === "tax") {
                 title.innerText = "Tax Invoice";
-                footer.innerText = "This is a computer-generated tax invoice";
+               // footer.innerText = "This is a computer-generated tax invoice";
                 container.classList.add("invoice-tax");
                 customerGSTIN.required = true;
 
             } else if (type === "proforma") {
                 title.innerText = "Proforma Invoice";
-                footer.innerText = "This is a computer-generated proforma invoice";
+                //footer.innerText = "This is a computer-generated proforma invoice";
                 container.classList.add("invoice-proforma");
                 customerGSTIN.required = false;
 
             } else if (type === "quotation") {
                 title.innerText = "Quotation";
-                footer.innerText = "This is a computer-generated quotation";
+                //footer.innerText = "This is a computer-generated quotation";
                 container.classList.add("invoice-quotation");
                 customerGSTIN.required = false;
             } else {
                 title.innerText = "Bill";
-                footer.innerText = "This is a computer-generated bill";
+                //footer.innerText = "This is a computer-generated bill";
                 container.classList.add("invoice-bill");
                 customerGSTIN.required = true;
             }
